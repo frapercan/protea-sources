@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "protea-sources"
+abstract: >-
+  Annotation source plugins of PROTEA (PROtein functional Embedding-based Annotation):
+  readers of the GO Annotation database, QuickGO, UniProt and InterPro that implement
+  the contract's annotation source and register through entry points.
+authors:
+  - family-names: "Pérez Canales"
+    given-names: "Francisco Miguel"
+    orcid: "https://orcid.org/0009-0008-6422-2303"
+repository-code: "https://github.com/frapercan/protea-sources"
+url: "https://protea-sources.readthedocs.io"
+license: Unlicense
+keywords:
+  - "protein function prediction"
+  - "Gene Ontology"
+  - "GO annotations"
+  - "UniProt"
+  - "InterPro"

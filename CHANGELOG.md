@@ -12,6 +12,8 @@ whose version bump drives downstream rebuilds.
 
 ### Added
 
+- The package metadata names its homepage, repository, documentation, changelog
+  and issue tracker.
 - `UniProtSource.fetch_accessions` and `AccessionsAnswer`: the accessions endpoint's
   TSV together with the UniProt release that served it (the `X-UniProt-Release` and
   `X-UniProt-Release-Date` headers, `None` when a response does not carry them). A
@@ -93,6 +95,13 @@ whose version bump drives downstream rebuilds.
 
 ### Changed
 
+- The `protea-contracts` pin moves to release 2.0.0 (protea-contracts #58), whose
+  feature schema gains the source families of the trees over the sources and whose
+  search space gains `whiten_above_storage_noise`. Nothing in this package reads
+  the schema or constructs the predict payloads.
+- One version string: `pyproject.toml` holds it, `__version__` and the
+  documentation read it from the installed distribution, and a test checks the
+  changelog's newest release entry against it.
 - Deduplicated the QuickGO TSV parsing loop: `parse_quickgo_tsv` and
   `QuickGoSource._fetch_page` now both delegate to
   `iter_quickgo_records`.

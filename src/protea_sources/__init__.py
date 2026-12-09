@@ -1,5 +1,13 @@
 """Annotation source plugins for the PROTEA stack."""
 
-__version__ = "0.2.1"
+from importlib.metadata import PackageNotFoundError
+from importlib.metadata import version as _distribution_version
+
+#: The installed distribution's version: pyproject.toml holds the one version
+#: string, and a source tree read without installing it reports "0+unknown".
+try:
+    __version__ = _distribution_version("protea-sources")
+except PackageNotFoundError:
+    __version__ = "0+unknown"
 
 __all__ = ["__version__"]

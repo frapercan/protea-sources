@@ -16,7 +16,9 @@ copyright = "2026, Francisco Miguel Pérez Canales"
 try:
     release = _pkg_version("protea-sources")
 except Exception:
-    release = "0.2.1"
+    # pyproject.toml holds the one version string; a tree built without
+    # installing the package has no version to show.
+    release = "0+unknown"
 version = release
 
 extensions = [
